@@ -1,23 +1,23 @@
-NHIET · 2026-12-13 21:50 UTC — tien chay ve dau (CHI DE DOC, khong phai lenh mua · LUAT.md muc 12)
+NHIET · 2026-12-14 14:21 UTC — tien chay ve dau (CHI DE DOC, khong phai lenh mua · LUAT.md muc 12)
 nguong dang chay: chuoi=7 · be phong >= $1.0 tr/7 ngay · toi da 12 dong · goi lai 2 lan
 CHUOI (khoi luong san phi tap trung) | 24 gio | 7 ngay | 7 ngay so 7 ngay truoc | 30 ngay so 30 ngay truoc
-  Solana           $684.1 tr    $7.89 ty     -33%     -20%
-  BSC              $468.8 tr    $4.73 ty     -36%      -5%
-  Base             $546.9 tr    $6.31 ty     -39%     +19%
-  Ethereum         $640.9 tr    $9.85 ty     -42%      +4%
-  Robinhood Chain  $168.0 tr    $2.04 ty     -43%     -30%
-  Hyperliquid L1   $104.4 tr    $1.79 ty     -50%     +42%
-  Arbitrum          $65.7 tr   $913.7 tr     -51%      +4%
+  Solana           $663.9 tr    $7.35 ty     -39%     -21%
+  BSC              $472.4 tr    $4.49 ty     -39%     -10%
+  Robinhood Chain  $158.4 tr    $1.97 ty     -43%     -31%
+  Base             $612.6 tr    $5.94 ty     -43%     +16%
+  Ethereum         $656.8 tr    $9.10 ty     -49%      -2%
+  Arbitrum          $68.6 tr   $797.5 tr     -59%      -1%
+  Hyperliquid L1   $109.1 tr    $1.48 ty     -62%     +35%
 BE PHONG (nhom Launchpad, 7 ngay >= $1.0 tr) | chuoi | 7 ngay | 7/7 | 30/30
-  pump.fun               Solana            $577.2 tr      -1%     -27%
-  Flap sh                BSC,X Layer        $54.9 tr     -12%      -7%
-  Montra                 Elysium            $36.1 tr     -78%    +204%
-  Meteora Dynamic Bondin Solana             $13.4 tr     -34%     -60%
-  LaunchLab              Solana             $11.4 tr     -62%     -59%
-  Pons V2                Robinhood Chain     $8.0 tr     +14%     -69%
-  Ascend Launchpad       Elysium             $6.9 tr     -68%      -2%
-  StonkFun               Solana              $6.6 tr     -70%     -59%
-  four.meme              BSC                 $6.1 tr    +141%     +29%
+  pump.fun               Solana            $583.7 tr      +2%     -27%
+  Flap sh                BSC,X Layer        $60.0 tr      +7%      -1%
+  Montra                 Elysium            $30.0 tr     -79%    +192%
+  Meteora Dynamic Bondin Solana             $12.1 tr     -39%     -61%
+  LaunchLab              Solana             $11.6 tr     -61%     -59%
+  Pons V2                Robinhood Chain     $8.3 tr     +39%     -68%
+  four.meme              BSC                 $6.2 tr    +153%      +9%
+  StonkFun               Solana              $6.2 tr     -73%     -59%
+  Ascend Launchpad       Elysium             $5.5 tr     -70%      -4%
   Legion                 Ethereum            $1.2 tr +9590208%        —
 🔴 Be phong tang manh co the chi do MOT token (LUAT.md 12 luat 3) — dem so token truoc khi doc la 'nong'.
 🔴 Bang noi O DAU, khong noi VI SAO. Chua cham viec treo #26 thi khong dung de quyet gi.
