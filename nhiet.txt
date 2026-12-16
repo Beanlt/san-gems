@@ -1,22 +1,22 @@
-NHIET · 2026-12-16 08:39 UTC — tien chay ve dau (CHI DE DOC, khong phai lenh mua · LUAT.md muc 12)
+NHIET · 2026-12-16 21:10 UTC — tien chay ve dau (CHI DE DOC, khong phai lenh mua · LUAT.md muc 12)
 nguong dang chay: chuoi=7 · be phong >= $1.0 tr/7 ngay · toi da 12 dong · goi lai 2 lan
 CHUOI (khoi luong san phi tap trung) | 24 gio | 7 ngay | 7 ngay so 7 ngay truoc | 30 ngay so 30 ngay truoc
   BSC              $866.2 tr    $4.58 ty     -35%     -13%
   Base             $989.7 tr    $6.01 ty     -41%     +11%
   Robinhood Chain  $232.9 tr    $1.76 ty     -41%     -31%
-  Solana           $996.6 tr    $6.39 ty     -47%     -21%
+  Solana            $1.07 ty    $6.92 ty     -42%     -20%
   Ethereum          $1.61 ty    $8.23 ty     -56%      -7%
-  Arbitrum         $156.1 tr   $791.8 tr     -59%      -9%
+  Arbitrum         $156.1 tr   $792.0 tr     -59%      -9%
   Hyperliquid L1   $270.8 tr    $1.31 ty     -66%     +21%
 BE PHONG (nhom Launchpad, 7 ngay >= $1.0 tr) | chuoi | 7 ngay | 7/7 | 30/30
-  pump.fun               Solana            $496.9 tr      -9%     -27%
+  pump.fun               Solana            $578.2 tr      +6%     -24%
   Flap sh                BSC,X Layer        $70.0 tr     +45%     +11%
   Montra                 Elysium            $17.1 tr     -79%    +188%
+  LaunchLab              Solana             $12.7 tr     -50%     -57%
   Meteora Dynamic Bondin Solana             $11.1 tr     -39%     -63%
-  LaunchLab              Solana              $9.8 tr     -61%     -59%
   Pons V2                Robinhood Chain     $8.1 tr     +76%     -67%
+  StonkFun               Solana              $5.7 tr     -70%     -56%
   four.meme              BSC                 $4.5 tr     +13%     +12%
-  StonkFun               Solana              $4.3 tr     -78%     -58%
   Ascend Launchpad       Elysium             $3.0 tr     -80%      -7%
   Legion                 Ethereum            $1.1 tr    +704%        —
 🔴 Be phong tang manh co the chi do MOT token (LUAT.md 12 luat 3) — dem so token truoc khi doc la 'nong'.
