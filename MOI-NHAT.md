@@ -1,4 +1,4 @@
-NHIET · 2026-12-20 12:29 UTC — tien chay ve dau (CHI DE DOC, khong phai lenh mua · LUAT.md muc 12)
+NHIET · 2026-12-20 21:43 UTC — tien chay ve dau (CHI DE DOC, khong phai lenh mua · LUAT.md muc 12)
 nguong dang chay: chuoi=7 · be phong >= $1.0 tr/7 ngay · toi da 12 dong · goi lai 2 lan
 CHUOI (khoi luong san phi tap trung) | 24 gio | 7 ngay | 7 ngay so 7 ngay truoc | 30 ngay so 30 ngay truoc
   Base             $954.3 tr    $6.66 ty      +6%      +6%
@@ -36,101 +36,44 @@ NGUONG DANG CHAY · MOT LOI DUY NHAT, NAM VE (Bean chot 13/09 — so ve = thu tu
    KHONG CO MOC BAN. Qua 1-2-3-4 = DANH SACH THEO DOI, chua phai ung vien.
    SO MO TA, KHONG chan ai: khoi luong 1h/nen · nhip lenh (LUAT.md 2.5 va 7.4)
 
-PHIEU · 2026-12-20 12:29 UTC
+PHIEU · 2026-12-20 21:43 UTC
 feed: 262 pool doc duoc · 0 trang loi
-so nho (token da ghi so trong 14 ngay, roi khoi feed): 177 token -> them 124 pool
-cham ket qua anh cu (moc 6/24/72 gio): 196 dong moi
-qua loc tho (mc $50,000-$1,500,000 · reserve>=$40,000): 73
-loai token co phieu chinh thuc (beacon StockFactory): 2 · ibm djt -> con 71
-doc duoc nen: 61 · pool qua non (<48 nen): 10 · loi goi: 0
-qua VE 1+2+3 (hinh dang gia): 7
-   luot vet: 6 pool chua thay Swap trong 6.000 khoi -> nhin lui 60,000 khoi
-GoPlus: doc duoc 1/7 con
+so nho (token da ghi so trong 14 ngay, roi khoi feed): 183 token -> them 133 pool
+cham ket qua anh cu (moc 6/24/72 gio): 126 dong moi
+qua loc tho (mc $50,000-$1,500,000 · reserve>=$40,000): 76
+loai token co phieu chinh thuc (beacon StockFactory): 3 · ibm mnst djt -> con 73
+doc duoc nen: 62 · pool qua non (<48 nen): 11 · loi goi: 0
+qua VE 1+2+3 (hinh dang gia): 5
+   luot vet: 3 pool chua thay Swap trong 6.000 khoi -> nhin lui 60,000 khoi
+GoPlus: doc duoc 1/5 con
 
-IMD  0x5f7bb59365ce557c26dbcaa4ee9d39a4b95b7127
-   VE 1 ✅ da rot nat : gia $1.158205566 = 22.6% dinh  (cua <=25%) · dinh $5.127379354 · 1288h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $1.281844838 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $1.155899852 / day 12h truoc $1.118635958
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = ? nen · $0 / nen $0
+HARMONIC  0xdee52f2ab639b6942b0d0f0565400b93b7a0fbe5
+   VE 1 ✅ da rot nat : gia $0.000415249 = 23.0% dinh  (cua <=25%) · dinh $0.001804469 · 971h tu dinh
+   VE 2 ✅ da nam li  : 23/24 gio nam duoi $0.000451117 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.00040889 / day 12h truoc $0.000395901
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $3 / nen $156
    NHIP LENH (mo ta, KHONG phai cua chan)
-      mua/ban  h1 — · h24 0.25   -> —
-      vi mua/vi ban h1 — · lenh tren moi vi —
+      mua/ban  h1 1.50 · h24 2.93   -> NHIEU LENH NHO BAT DAY
+      vi mua/vi ban h1 0.50 · lenh tren moi vi 1.7
       🔴 Ty le cao KHONG co nghia gia se len — xem LUAT.md 7.4
-   GOPLUS: ma DONG 🔴 · thue mua 0 · thue ban 0
-   🔴 GOPLUS CHAN: is_open_source
-   LOAI O VE 4 — GOPLUS: is_open_source
-
-RAM  0x4f5bd1f39658b504a702e91cf03883a186241e18
-   VE 1 ✅ da rot nat : gia $0.000115155 = 15.6% dinh  (cua <=25%) · dinh $0.000738006 · 468h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000184502 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000115155 / day 12h truoc $0.000109529
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = ? nen · $0 / nen $579
-   NHIP LENH (mo ta, KHONG phai cua chan)
-      mua/ban  h1 1.00 · h24 0.84   -> CAN
-      vi mua/vi ban h1 1.00 · lenh tren moi vi 1.5
-      🔴 Ty le cao KHONG co nghia gia se len — xem LUAT.md 7.4
-   VE 4 ✅ sach nang: doi ung that $51,218  (GeckoTerminal bao tong pool $82,140) · phi pool ? (GT khong khai)
+   VE 4 ✅ sach nang: doi ung that $23,375  (GeckoTerminal bao tong pool $46,803) · phi pool ? (GT khong khai)
    GOPLUS: ⛔ khong co du lieu con nay — KHONG BIET, khong phai sach
-   von hoa $114,358 · cap TTEQ · vol24 $21,103 · pool 0xf055fa8d7e17eaa9867769e62d9150aaa30831f2614c1b66846b6eb693abf52d
+   von hoa $337,335 · cap WETH · vol24 $10,667 · pool 0x77ea11bbfb8f1259c702cb0ebc2105b7c007db89cf30c2f1a8776886a4467c07
    DANH SACH THEO DOI
-   khoa DopplerHookInitializer status Locked -> KHONG rut duoc pool chinh (doc getState) · vi to nhat 2.79% (cua 5%) · top10 21.71% (cua 25%)
-   khu hoi $250: 1.95% / cua 5.00%  (truot gia hai chieu + phi pool ? (GT khong khai))
-   VE 5 — co nguoi vao (so voi anh chup cach 7.3 gio):
-      so vi   806 -> 805  (-0.1% · -0.02%/gio) 🔴 nguoi ta dang bo di
-      doi ung $54,821 -> $51,218 (-6.6%) · THUOC 2 = 0.99 khong ai dong vao
-      VE 5 (mo ta, KHONG chan) dau -  (so vi -0.1% · thuoc 2 0.99)
-   ⇒ UNG VIEN 4/4 · DA BAO 19/12 05:47 UTC — khong bao lai iPhone trong 48 gio
+   khoa PonsV2LaunchLocker giu 8.16% cung -> KHONG rut duoc pool chinh · vi to nhat 2.05% (cua 5%) · top10 16.75% (cua 25%)
+   khu hoi $250: 4.28% / cua 5.00%  (truot gia hai chieu + phi pool ? (GT khong khai))
+   VE 5 — co nguoi vao (so voi anh chup cach 40.3 gio):
+      ⬜ anh cu cach 40.3 gio, ngoai dai 1-24h -> KHONG cham
+   ⇒ UNG VIEN 4/4 — qua du bon ve
       🔴 Bon ve CHUA ve nao duoc kiem la co du bao (LUAT.md 9.2). SO DO, khong phai lenh vao.
-   VUNG DUNG DUOC: $0.000017559 -> $0.000184502
-      tran xep $0.000184502 = 25% dinh · san phi $0.000017559 = noi khu hoi cham 5%
-      ✅ gia nay $0.000115155 (15.6% dinh) -> GIA DAT LENH: $0.000116279
-         = gia nay + 0.976% truot chieu MUA (khu hoi hai chieu 1.952%, chia doi)
+   VUNG DUNG DUOC: $0.000303981 -> $0.000451117
+      tran xep $0.000451117 = 25% dinh · san phi $0.000303981 = noi khu hoi cham 5%
+      ✅ gia nay $0.000415249 (23.0% dinh) -> GIA DAT LENH: $0.000424132
+         = gia nay + 2.139% truot chieu MUA (khu hoi hai chieu 4.278%, chia doi)
       da hoi 0% quang day-sau-dinh -> dinh (0=day, 100=dinh)
-   ten day du: Ramcoin
-   web: khong khai
-   X:   khong khai
-   Y TUONG: ⬜ CHUA KIEM — mo web o tren, MO HET CAC TRANG (ca /treasury, /docs...),
-            tu ghi MOT cau. Cam doan tu cai ten, cam dung o trang chu (ca FAB 09/09).
-   DANH GIA Y TUONG — bat buoc dien du 3 o, xem LUAT.md muc 4.5:
-      bac:      [LOP VO / GHEP LAI CO CHO MOI / TU LAM HA TANG]
-      chep cua: [ten cai goc — hoac 'chua thay cai goc', cam bo trong]
-      phep thu: [cai no khai kiem duoc tren chuoi bang gi]
-      🔴 bac KHONG doi co lenh, KHONG doi cua, KHONG doi gi het.
-   🔴 2 DIA CHI CUNG MA tren chuoi nay (14 pool). To nhat 0x5173D45A1191eE33cBB7D8c7e65f21B04eD54802 von hoa $744,890
-      /search cat o 50 -> day la SAN. /search tra VON HOA LON NHAT trong moi pool
-      -> pool bui thoi so len (ca CRUMBS: $4.020.453 vs pool chinh $324.227).
-      🔴 SO DIA CHI DU 42 KY TU (ca STREAM `f94c` · CRUMBS `9136` · MARIO `420c`).
-   ⏰ GIO IN PHIEU: 2026-12-20 12:29 UTC  — vao tien muon hon thi DO LAI truoc, xu theo so moi
-
-MI  0x88de4991146ecf15e4ca2cf44dce3b9f5c0f1e18
-   VE 1 ✅ da rot nat : gia $0.000064415 = 14.5% dinh  (cua <=25%) · dinh $0.000444836 · 280h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000111209 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000064415 / day 12h truoc $0.000061375
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 59.4x nen · $8 / nen $0
-   NHIP LENH (mo ta, KHONG phai cua chan)
-      mua/ban  h1 — · h24 1.19   -> —
-      vi mua/vi ban h1 — · lenh tren moi vi —
-      🔴 Ty le cao KHONG co nghia gia se len — xem LUAT.md 7.4
-   VE 4 ✅ sach nang: doi ung that $46,147  (GeckoTerminal bao tong pool $61,867) · phi pool ? (GT khong khai)
-   GOPLUS: ⛔ khong co du lieu con nay — KHONG BIET, khong phai sach
-   von hoa $64,004 · cap ANT · vol24 $2,816 · pool 0x5c94edd57bce0a89558a4079f54e79ae88d3d33961ebeffa67a326be2776bb22
-   DANH SACH THEO DOI
-   khoa DopplerHookInitializer status Locked -> KHONG rut duoc pool chinh (doc getState) · vi to nhat 2.61% (cua 5%) · top10 16.52% (cua 25%)
-   khu hoi $250: 2.17% / cua 5.00%  (truot gia hai chieu + phi pool ? (GT khong khai))
-   VE 5 — co nguoi vao (so voi anh chup cach 7.3 gio):
-      so vi   363 -> 362  (-0.3% · -0.04%/gio) 🔴 nguoi ta dang bo di
-      doi ung $46,819 -> $46,147 (-1.4%) · THUOC 2 = 0.99 khong ai dong vao
-      VE 5 (mo ta, KHONG chan) dau -  (so vi -0.3% · thuoc 2 0.99)
-   ⇒ UNG VIEN 4/4 · DA BAO 19/12 12:43 UTC — khong bao lai iPhone trong 48 gio
-      🔴 Bon ve CHUA ve nao duoc kiem la co du bao (LUAT.md 9.2). SO DO, khong phai lenh vao.
-   VUNG DUNG DUOC: $0.000012099 -> $0.000111209
-      tran xep $0.000111209 = 25% dinh · san phi $0.000012099 = noi khu hoi cham 5%
-      ✅ gia nay $0.000064415 (14.5% dinh) -> GIA DAT LENH: $0.000065113
-         = gia nay + 1.083% truot chieu MUA (khu hoi hai chieu 2.167%, chia doi)
-      da hoi 0% quang day-sau-dinh -> dinh (0=day, 100=dinh)
-   ten day du: Machine Inu
-   web: khong khai
-   X:   https://x.com/machineinuarmy?s=11
+   ten day du: Harmonic Agent
+   web: https://harmonicagent.solutions/
+   X:   https://x.com/HarmonicAgents · https://t.me/HarmonicAgent_Bot · https://www.tiktok.com/@harmonicagent
    Y TUONG: ⬜ CHUA KIEM — mo web o tren, MO HET CAC TRANG (ca /treasury, /docs...),
             tu ghi MOT cau. Cam doan tu cai ten, cam dung o trang chu (ca FAB 09/09).
    DANH GIA Y TUONG — bat buoc dien du 3 o, xem LUAT.md muc 4.5:
@@ -139,77 +82,52 @@ MI  0x88de4991146ecf15e4ca2cf44dce3b9f5c0f1e18
       phep thu: [cai no khai kiem duoc tren chuoi bang gi]
       🔴 bac KHONG doi co lenh, KHONG doi cua, KHONG doi gi het.
    dia chi cung ma tren chuoi nay: 1
-   ⏰ GIO IN PHIEU: 2026-12-20 12:29 UTC  — vao tien muon hon thi DO LAI truoc, xu theo so moi
+   ⏰ GIO IN PHIEU: 2026-12-20 21:43 UTC  — vao tien muon hon thi DO LAI truoc, xu theo so moi
 
-PAIR  0x6b1d42927b1a84ec28fa88d4fc6fa7af404966be
-   VE 1 ✅ da rot nat : gia $0.000182104 = 13.0% dinh  (cua <=25%) · dinh $0.001395614 · 1240h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000348904 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000182104 / day 12h truoc $0.000178798
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 3.2x nen · $42 / nen $13
-   NHIP LENH (mo ta, KHONG phai cua chan)
-      mua/ban  h1 0.00 · h24 1.53   -> IT LENH, NGHIENG BAN
-      vi mua/vi ban h1 0.00 · lenh tren moi vi 1.0
-      🔴 Ty le cao KHONG co nghia gia se len — xem LUAT.md 7.4
-   VE 4 🔴 sach nang: doi ung that $23,412  (GeckoTerminal bao tong pool $44,322) · phi pool ? (GT khong khai)
-   GOPLUS: ⛔ khong co du lieu con nay — KHONG BIET, khong phai sach
-   von hoa $156,948 · cap SPY 1% · vol24 $3,745 · pool 0xf224a070c8626c890a085b258cf562ee4bf052b6d1d59104b3b44d722640c001
-   LOAI O VE 4 — NGUOI GIU: KHONG THAY locker nao trong top -> coi nhu RUT DUOC · vi to nhat 2.04% (cua 5%) · top10 13.09% (cua 25%)
-
-LOBIN  0x75d874378ae31b33ab9e7a40b4dca96134221111
-   VE 1 ✅ da rot nat : gia $0.000147482 = 7.5% dinh  (cua <=25%) · dinh $0.001967694 · 1111h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000491924 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000145827 / day 12h truoc $0.000143104
+HOTDOG  0x45443a4a7b58ab26a4b4d72616cf36d5aae7188c
+   VE 1 ✅ da rot nat : gia $0.000175679 = 15.9% dinh  (cua <=25%) · dinh $0.001103145 · 1360h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000275786 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000175679 / day 12h truoc $0.000175679
    KHOI LUONG (mo ta, KHONG phai cua chan): 1h = ? nen · $0 / nen $0
    NHIP LENH (mo ta, KHONG phai cua chan)
-      mua/ban  h1 1.00 · h24 0.79   -> CAN
-      vi mua/vi ban h1 1.00 · lenh tren moi vi 1.0
+      mua/ban  h1 — · h24 0.00   -> —
+      vi mua/vi ban h1 — · lenh tren moi vi —
       🔴 Ty le cao KHONG co nghia gia se len — xem LUAT.md 7.4
-   VE 4 🔴 sach nang: doi ung that $23,310  (GeckoTerminal bao tong pool $59,235) · phi pool ? (GT khong khai)
-   GOPLUS: ⛔ khong co du lieu con nay — KHONG BIET, khong phai sach
-   von hoa $147,481 · cap WETH 0.3% · vol24 $1,111 · pool 0xf1289106ef25c46c4c2c0d7c87f7f506723650f5629ea17ad27c20f896029667
-   LOAI O VE 4 — NGUOI GIU: KHONG THAY locker nao trong top -> coi nhu RUT DUOC · vi to nhat 4.86% (cua 5%) · top10 25.99% (cua 25%)
+   VE 4 🔴 sach nang: doi ung that $22,002  (GeckoTerminal bao tong pool $47,907) · phi pool ? (GT khong khai)
+   GOPLUS: ma MO · thue mua 0 · thue ban 0
+   von hoa $175,679 · cap COST 1% · vol24 $704 · pool 0x264ad13bfc0585208b7d8b1712df51b096a5f55c
+   LOAI O VE 4 — NGUOI GIU: KHONG THAY locker nao trong top -> coi nhu RUT DUOC · vi to nhat 2.10% (cua 5%) · top10 14.18% (cua 25%)
 
-TEXEL  0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8
-   VE 1 ✅ da rot nat : gia $0.000342394 = 10.4% dinh  (cua <=25%) · dinh $0.003287744 · 574h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000821936 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000324423 / day 12h truoc $0.000313576
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.0x nen · $911 / nen $874
+BLESSED  0xce95e835b149024530f0667e9f2cf34dc5e31c11
+   VE 1 ✅ da rot nat : gia $7.673256898 = 13.2% dinh  (cua <=25%) · dinh $58.118071825 · 1251h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $14.529517956 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $7.669482987 / day 12h truoc $7.669482987
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = ? nen · $0 / nen $0
    NHIP LENH (mo ta, KHONG phai cua chan)
-      mua/ban  h1 0.17 · h24 0.99   -> IT LENH, NGHIENG BAN
-      vi mua/vi ban h1 0.17 · lenh tren moi vi 1.0
+      mua/ban  h1 — · h24 0.50   -> —
+      vi mua/vi ban h1 — · lenh tren moi vi —
       🔴 Ty le cao KHONG co nghia gia se len — xem LUAT.md 7.4
-   VE 4 ✅ sach nang: doi ung that $21,384  (GeckoTerminal bao tong pool $43,146) · phi pool ? (GT khong khai)
+   VE 4 ⬜ sach nang: doi ung that CHUA DO DUOC  (GeckoTerminal bao tong pool $59,562) · phi pool ? (GT khong khai)
    GOPLUS: ⛔ khong co du lieu con nay — KHONG BIET, khong phai sach
-   von hoa $342,913 · cap WETH · vol24 $28,060 · pool 0x5e73f5892ef5cf4d553fe0cc9b109e884c3c2a52635bf6c4f1dceff9637fe932
-   DANH SACH THEO DOI
-   khoa PonsV2LaunchLocker giu 8.16% cung -> KHONG rut duoc pool chinh · vi to nhat 3.82% (cua 5%) · top10 23.44% (cua 25%)
-   khu hoi $250: 4.68% / cua 5.00%  (truot gia hai chieu + phi pool ? (GT khong khai))
-   VE 5 — co nguoi vao (so voi anh chup cach 7.3 gio):
-      so vi   1,518 -> 1,510  (-0.5% · -0.07%/gio) 🔴 nguoi ta dang bo di
-      doi ung $20,084 -> $21,384 (+6.5%) · THUOC 2 = 1.04 khong ai dong vao
-      VE 5 (mo ta, KHONG chan) dau -  (so vi -0.5% · thuoc 2 1.04)
-   ⇒ UNG VIEN 4/4 · DA BAO 19/12 21:46 UTC — khong bao lai iPhone trong 48 gio
-      🔴 Bon ve CHUA ve nao duoc kiem la co du bao (LUAT.md 9.2). SO DO, khong phai lenh vao.
-   VUNG DUNG DUOC: $0.000299499 -> $0.000821936
-      tran xep $0.000821936 = 25% dinh · san phi $0.000299499 = noi khu hoi cham 5%
-      ✅ gia nay $0.000342394 (10.4% dinh) -> GIA DAT LENH: $0.0003504
-         = gia nay + 2.338% truot chieu MUA (khu hoi hai chieu 4.676%, chia doi)
-      da hoi 1% quang day-sau-dinh -> dinh (0=day, 100=dinh)
-   ten day du: Texel
-   web: https://texel.run/
-   X:   https://x.com/texelrun
-   Y TUONG: ⬜ CHUA KIEM — mo web o tren, MO HET CAC TRANG (ca /treasury, /docs...),
-            tu ghi MOT cau. Cam doan tu cai ten, cam dung o trang chu (ca FAB 09/09).
-   DANH GIA Y TUONG — bat buoc dien du 3 o, xem LUAT.md muc 4.5:
-      bac:      [LOP VO / GHEP LAI CO CHO MOI / TU LAM HA TANG]
-      chep cua: [ten cai goc — hoac 'chua thay cai goc', cam bo trong]
-      phep thu: [cai no khai kiem duoc tren chuoi bang gi]
-      🔴 bac KHONG doi co lenh, KHONG doi cua, KHONG doi gi het.
-   dia chi cung ma tren chuoi nay: 1
-   ⏰ GIO IN PHIEU: 2026-12-20 12:29 UTC  — vao tien muon hon thi DO LAI truoc, xu theo so moi
+   von hoa $96,077 · cap USDG 0.3% · vol24 $10 · pool 0xd6ff25e4f340275e9050962b386d97dc7115dd77167828a32819d25ea13a6847
+   ⛔ LOAI O VE 4: chua do duoc doi ung (khong co Swap trong 60,000 khoi gan nhat (da chay luot vet))
+
+PIZZA  0xd086f891229cd123aadfcae7c4b40150a80fd9d7
+   VE 1 ✅ da rot nat : gia $0.000197256 = 6.0% dinh  (cua <=25%) · dinh $0.003309011 · 1229h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000827253 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000197222 / day 12h truoc $0.00019649
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = ? nen · $0 / nen $0
+   NHIP LENH (mo ta, KHONG phai cua chan)
+      mua/ban  h1 — · h24 0.67   -> —
+      vi mua/vi ban h1 — · lenh tren moi vi —
+      🔴 Ty le cao KHONG co nghia gia se len — xem LUAT.md 7.4
+   VE 4 ⬜ sach nang: doi ung that CHUA DO DUOC  (GeckoTerminal bao tong pool $124,858) · phi pool ? (GT khong khai)
+   GOPLUS: ⛔ khong co du lieu con nay — KHONG BIET, khong phai sach
+   von hoa $177,530 · cap USDG · vol24 $239 · pool 0xdf3fbf9be296615d5ee32ccb4c2884599a93dd5dc91ad2b779dda99c7ce53bdd
+   ⛔ LOAI O VE 4: chua do duoc doi ung (khong co Swap trong 60,000 khoi gan nhat (da chay luot vet))
 
 BID  0x318cea8534cbab6ee1d1a299cbe0f7ee87dd9716
-   VE 1 ✅ da rot nat : gia $2.593717135 = 6.5% dinh  (cua <=25%) · dinh $40.168610419 · 1044h tu dinh
+   VE 1 ✅ da rot nat : gia $2.593717135 = 6.5% dinh  (cua <=25%) · dinh $40.168610419 · 1054h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $10.042152605 (cua >=20)
    VE 3 ✅ het tao day: day 12h sau $2.593717135 / day 12h truoc $2.593717135
    KHOI LUONG (mo ta, KHONG phai cua chan): 1h = ? nen · $0 / nen $0
@@ -222,8 +140,9 @@ BID  0x318cea8534cbab6ee1d1a299cbe0f7ee87dd9716
    von hoa $54,468 · cap WETH · vol24 $0 · pool 0x4acaee706d97b65854533cb5d2a0ed59102a58df3bf59a1d73c8bea0b929d2dc
    ⛔ LOAI O VE 4: chua do duoc doi ung (khong co Swap trong 60,000 khoi gan nhat (da chay luot vet))
 
-da ghi 61 dong anh chup + 10 dong ro doi chung vao DO-DEM.md
-danh sach theo doi (qua 1-2-3-4): 3
-UNG VIEN 4/4 (qua 1-2-3-4): 3 · RAM MI TEXEL
+da ghi 62 dong anh chup + 11 dong ro doi chung vao DO-DEM.md
+da ghi 1 dong vao so DA-BAO.md: HARMONIC
+danh sach theo doi (qua 1-2-3-4): 1
+UNG VIEN 4/4 (qua 1-2-3-4): 1 · HARMONIC
 CO VANG (so vi tang > 1%, dang co nguoi duoi cu bat): 0 · —
-[185 cu · 1198 giay]
+[174 cu · 1245 giay]
