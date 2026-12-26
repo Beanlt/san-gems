@@ -1,7 +1,7 @@
-NHIET · 2026-12-26 06:05 UTC — tien chay ve dau (CHI DE DOC, khong phai lenh mua · LUAT.md muc 12)
+NHIET · 2026-12-26 13:19 UTC — tien chay ve dau (CHI DE DOC, khong phai lenh mua · LUAT.md muc 12)
 nguong dang chay: chuoi=7 · be phong >= $1.0 tr/7 ngay · toi da 12 dong · goi lai 2 lan
 CHUOI (khoi luong san phi tap trung) | 24 gio | 7 ngay | 7 ngay so 7 ngay truoc | 30 ngay so 30 ngay truoc
-  Solana            $1.39 ty    $7.60 ty     +14%     -25%
+  Solana            $1.25 ty    $8.02 ty     +20%     -24%
   Arbitrum         $128.7 tr   $947.8 tr     +13%     -23%
   BSC              $610.4 tr    $5.05 ty      +9%     -20%
   Base             $961.0 tr    $6.83 ty      +9%      -4%
@@ -9,11 +9,11 @@ CHUOI (khoi luong san phi tap trung) | 24 gio | 7 ngay | 7 ngay so 7 ngay truoc 
   Hyperliquid L1   $141.5 tr    $1.29 ty      -4%      -8%
   Ethereum          $1.14 ty    $7.13 ty     -13%     -23%
 BE PHONG (nhom Launchpad, 7 ngay >= $1.0 tr) | chuoi | 7 ngay | 7/7 | 30/30
-  pump.fun               Solana            $469.6 tr     -19%     -24%
+  pump.fun               Solana            $544.0 tr      -6%     -21%
   Flap sh                BSC,X Layer        $59.1 tr     -16%     +32%
   Meteora Dynamic Bondin Solana             $26.3 tr     +66%     -54%
-  LaunchLab              Solana             $22.1 tr     +53%     -53%
-  StonkFun               Solana              $4.4 tr     -11%      -8%
+  LaunchLab              Solana             $25.7 tr     +78%     -51%
+  StonkFun               Solana              $4.9 tr      -2%      -7%
   Pons V2                Robinhood Chain     $3.3 tr     -35%     -68%
   four.meme              BSC                 $3.2 tr     -38%      +6%
 🔴 Be phong tang manh co the chi do MOT token (LUAT.md 12 luat 3) — dem so token truoc khi doc la 'nong'.
