@@ -1,21 +1,22 @@
-NHIET · 2026-12-31 19:56 UTC — tien chay ve dau (CHI DE DOC, khong phai lenh mua · LUAT.md muc 12)
+NHIET · 2027-01-01 07:05 UTC — tien chay ve dau (CHI DE DOC, khong phai lenh mua · LUAT.md muc 12)
 nguong dang chay: chuoi=7 · be phong >= $1.0 tr/7 ngay · toi da 12 dong · goi lai 2 lan
 CHUOI (khoi luong san phi tap trung) | 24 gio | 7 ngay | 7 ngay so 7 ngay truoc | 30 ngay so 30 ngay truoc
-  BSC              $849.9 tr    $4.50 ty      +7%     -18%
-  Solana            $1.25 ty    $7.97 ty      +7%     -16%
-  Arbitrum         $163.0 tr   $991.1 tr      +6%     -11%
-  Ethereum          $1.18 ty    $7.02 ty      -4%      -8%
-  Base              $1.02 ty    $5.77 ty     -11%      -6%
-  Hyperliquid L1   $220.8 tr    $1.17 ty     -15%      -2%
-  Robinhood Chain  $179.8 tr    $1.13 ty     -33%     -51%
+  Arbitrum         $187.1 tr    $1.01 ty      +7%     -12%
+  BSC              $715.3 tr    $4.48 ty      +4%     -20%
+  Ethereum          $1.21 ty    $7.18 ty      +3%      -9%
+  Hyperliquid L1   $285.5 tr    $1.28 ty      -4%      -3%
+  Solana            $1.33 ty    $7.29 ty      -7%     -18%
+  Base             $985.1 tr    $5.75 ty     -12%      -8%
+  Robinhood Chain  $214.0 tr    $1.11 ty     -33%     -54%
 BE PHONG (nhom Launchpad, 7 ngay >= $1.0 tr) | chuoi | 7 ngay | 7/7 | 30/30
-  pump.fun               Solana            $579.2 tr      +4%     -19%
-  Flap sh                BSC,X Layer        $87.5 tr     +46%     +21%
-  Meteora Dynamic Bondin Solana             $25.1 tr      -1%     -41%
-  LaunchLab              Solana             $21.2 tr     -15%     -40%
-  StonkFun               Solana              $8.1 tr     +81%    +103%
-  four.meme              BSC                 $4.0 tr     -18%      -6%
-  Pons V2                Robinhood Chain     $1.9 tr     -54%     -72%
+  pump.fun               Solana            $495.3 tr     -11%     -22%
+  Flap sh                BSC,X Layer        $93.8 tr     +54%     +22%
+  Meteora Dynamic Bondin Solana             $24.4 tr      -6%     -38%
+  LaunchLab              Solana             $18.8 tr     -21%     -46%
+  StonkFun               Solana              $7.2 tr     +52%     +42%
+  four.meme              BSC                 $4.2 tr     +14%      -6%
+  VECT                   X Layer             $3.2 tr        —        —
+  Pons V2                Robinhood Chain     $1.5 tr     -63%     -74%
 🔴 Be phong tang manh co the chi do MOT token (LUAT.md 12 luat 3) — dem so token truoc khi doc la 'nong'.
 🔴 Bang noi O DAU, khong noi VI SAO. Chua cham viec treo #26 thi khong dung de quyet gi.
 
